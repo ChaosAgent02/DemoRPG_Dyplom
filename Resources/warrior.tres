@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="PlayerClass" format=3 uid="uid://dymsnbsph44ka"]
+
+[ext_resource type="Script" uid="uid://b5qf1g76g0r60" path="res://Classes.gd" id="1_kakq7"]
+
+[resource]
+script = ExtResource("1_kakq7")
+name = "Воин"
+strength_bonus = 3
+constitution_bonus = 2
+metadata/_custom_type_script = "uid://b5qf1g76g0r60"

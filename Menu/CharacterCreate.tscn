@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://cgcptha2oeubi"]
+
+[ext_resource type="Script" uid="uid://m760belc8wln" path="res://character_create.gd" id="1_5akvr"]
+[ext_resource type="PackedScene" uid="uid://5x5ydovtbub7" path="res://Menu/Classes.tscn" id="2_kia6g"]
+[ext_resource type="PackedScene" uid="uid://c5abmixy64bbg" path="res://Menu/Races.tscn" id="3_5ih8d"]
+[ext_resource type="PackedScene" uid="uid://w2npfc6p3r43" path="res://Menu/Specifications.tscn" id="4_2qxjh"]
+[ext_resource type="PackedScene" uid="uid://biy6cnlnaqoc8" path="res://Menu/Name.tscn" id="5_je4dj"]
+
+[node name="Control" type="Control" unique_id=1783176365]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5akvr")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=62354739]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.023000002
+anchor_top = 0.085
+anchor_right = 0.98
+anchor_bottom = 0.934
+offset_left = 0.5039978
+offset_top = -0.08000183
+offset_right = 0.040039063
+offset_bottom = -0.23199463
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=1429907067]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Classes" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=1547974532]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Класс"
+alignment = 0
+
+[node name="Races" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=1374009732]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Раса"
+alignment = 0
+
+[node name="Specifications" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=541405190]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Характеристики"
+alignment = 0
+
+[node name="Spells" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=916233592]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Заклинания"
+alignment = 0
+
+[node name="Space" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=466872341]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="Name" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=18896776]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Имя"
+alignment = 0
+
+[node name="Start" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=631674883]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "ИГРАТЬ"
+alignment = 0
+
+[node name="Panel" type="Panel" parent="HBoxContainer" unique_id=1036361436]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Pages" type="Control" parent="HBoxContainer/Panel" unique_id=1492252584]
+layout_mode = 1
+anchor_right = 1.0
+anchor_bottom = 0.99600005
+offset_right = -1.0
+offset_bottom = 0.19995117
+
+[node name="ClassPage" parent="HBoxContainer/Panel/Pages" unique_id=2126286854 instance=ExtResource("2_kia6g")]
+visible = false
+layout_mode = 1
+
+[node name="RacePage" parent="HBoxContainer/Panel/Pages" unique_id=1100793387 instance=ExtResource("3_5ih8d")]
+visible = false
+layout_mode = 1
+
+[node name="SpPage" parent="HBoxContainer/Panel/Pages" unique_id=1760024536 instance=ExtResource("4_2qxjh")]
+visible = false
+layout_mode = 1
+
+[node name="NamePage" parent="HBoxContainer/Panel/Pages" unique_id=1387844919 instance=ExtResource("5_je4dj")]
+visible = false
+layout_mode = 1
+
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/Classes" to="." method="_on_classes_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/Races" to="." method="_on_races_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/Specifications" to="." method="_on_specifications_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/Spells" to="." method="_on_spells_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/Name" to="." method="_on_name_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/Start" to="." method="_on_start_pressed"]

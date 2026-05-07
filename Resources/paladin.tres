@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PlayerClass" format=3 uid="uid://csu4yu3k22sum"]
+
+[ext_resource type="Script" uid="uid://b5qf1g76g0r60" path="res://Classes.gd" id="1_2kuj0"]
+
+[resource]
+script = ExtResource("1_2kuj0")
+name = "Паладин"
+strength_bonus = 2
+constitution_bonus = 2
+intelligence_bonus = 1
+metadata/_custom_type_script = "uid://b5qf1g76g0r60"

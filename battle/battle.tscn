@@ -1,0 +1,462 @@
+[gd_scene format=3 uid="uid://c7qmdwh6pkkaj"]
+
+[ext_resource type="Script" uid="uid://cfv6jrivhyxj7" path="res://battle.gd" id="1_5i14j"]
+[ext_resource type="Resource" uid="uid://5n25ilhnjp0h" path="res://battle/Crab.tres" id="2_4mnim"]
+[ext_resource type="Texture2D" uid="uid://crn6o87ard86j" path="res://Assets/ElfWalkSpritesheet.png" id="2_5i14j"]
+[ext_resource type="Texture2D" uid="uid://psa8blqbrbvg" path="res://Assets/Crab_Sprite_Sheet.png" id="3_6hnvb"]
+[ext_resource type="Texture2D" uid="uid://34in37erbg0j" path="res://Assets/Water_Beach.jpg" id="3_y8dot"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vgh7b"]
+bg_color = Color(1, 0, 0, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s1nrw"]
+bg_color = Color(0.14901961, 0.9098039, 0, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l1kiu"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(0, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7fucf"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(32, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iorop"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(64, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rxlun"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(96, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vlrs1"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hvjow"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qybyd"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(64, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eu6g2"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(96, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t8p1f"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rgsk0"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tkkqt"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(64, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a56dj"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dxsh4"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_phvbk"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sf8fp"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ihybe"]
+atlas = ExtResource("3_6hnvb")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_64td2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l1kiu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7fucf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iorop")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rxlun")
+}],
+"loop": true,
+"name": &"attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vlrs1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hvjow")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qybyd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eu6g2")
+}],
+"loop": true,
+"name": &"death",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t8p1f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rgsk0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tkkqt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a56dj")
+}],
+"loop": true,
+"name": &"hit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dxsh4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_phvbk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sf8fp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ihybe")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y8dot"]
+atlas = ExtResource("2_5i14j")
+region = Rect2(0, 136, 34, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8iya5"]
+atlas = ExtResource("2_5i14j")
+region = Rect2(34, 136, 34, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4i5nv"]
+atlas = ExtResource("2_5i14j")
+region = Rect2(68, 136, 34, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hkish"]
+atlas = ExtResource("2_5i14j")
+region = Rect2(0, 68, 34, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_phggq"]
+atlas = ExtResource("2_5i14j")
+region = Rect2(0, 170, 34, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_27id6"]
+atlas = ExtResource("2_5i14j")
+region = Rect2(34, 170, 34, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m3api"]
+atlas = ExtResource("2_5i14j")
+region = Rect2(68, 170, 34, 34)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ebf04"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y8dot")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8iya5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4i5nv")
+}],
+"loop": true,
+"name": &"attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hkish")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_phggq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_27id6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m3api")
+}],
+"loop": true,
+"name": &"magic",
+"speed": 2.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6xiox"]
+bg_color = Color(1, 0, 0, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5i14j"]
+bg_color = Color(0, 0.9137255, 0, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_auib0"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y8dot"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8iya5"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+
+[node name="Battle" type="Control" unique_id=178300134]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5i14j")
+enemy = ExtResource("2_4mnim")
+
+[node name="Background" type="TextureRect" parent="." unique_id=2084495596]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_y8dot")
+expand_mode = 2
+
+[node name="EnemyContainer" type="VBoxContainer" parent="." unique_id=231371238]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 799.0
+offset_top = 329.0
+offset_right = -164.0
+offset_bottom = -93.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ProgressBar" type="ProgressBar" parent="EnemyContainer" unique_id=1304353200]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/background = SubResource("StyleBoxFlat_vgh7b")
+theme_override_styles/fill = SubResource("StyleBoxFlat_s1nrw")
+step = 1.0
+value = 50.0
+show_percentage = false
+
+[node name="Label" type="Label" parent="EnemyContainer/ProgressBar" unique_id=975988584]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -3.0
+offset_bottom = 4.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "HP: 25/50"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Enemy" type="AnimatedSprite2D" parent="EnemyContainer" unique_id=1049722231]
+position = Vector2(93, 124)
+scale = Vector2(6, 6.5625005)
+sprite_frames = SubResource("SpriteFrames_64td2")
+animation = &"attack"
+
+[node name="PlayerContainer" type="VBoxContainer" parent="." unique_id=1577467855]
+layout_mode = 0
+offset_left = 205.0
+offset_top = 308.0
+offset_right = 375.0
+offset_bottom = 448.0
+
+[node name="Player" type="AnimatedSprite2D" parent="PlayerContainer" unique_id=534447747]
+position = Vector2(88.00001, 170)
+scale = Vector2(5.529412, 6.147059)
+sprite_frames = SubResource("SpriteFrames_ebf04")
+animation = &"idle"
+
+[node name="ProgressBar" type="ProgressBar" parent="PlayerContainer" unique_id=730416514]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_6xiox")
+theme_override_styles/fill = SubResource("StyleBoxFlat_5i14j")
+step = 1.0
+value = 75.0
+show_percentage = false
+
+[node name="Label" type="Label" parent="PlayerContainer/ProgressBar" unique_id=161239372]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "HP: 75/100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ActionsPanel" type="Panel" parent="." unique_id=1020177010]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -63.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Actions" type="HBoxContainer" parent="ActionsPanel" unique_id=1741000333]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Attack" type="Button" parent="ActionsPanel/Actions" unique_id=576084633]
+layout_mode = 2
+size_flags_horizontal = 3
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_auib0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_y8dot")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y8dot")
+text = "Атаковать"
+
+[node name="Magic" type="Button" parent="ActionsPanel/Actions" unique_id=489272479]
+layout_mode = 2
+size_flags_horizontal = 3
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_auib0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_y8dot")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y8dot")
+text = "Магия"
+
+[node name="Items" type="Button" parent="ActionsPanel/Actions" unique_id=226418155]
+layout_mode = 2
+size_flags_horizontal = 3
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_auib0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_y8dot")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y8dot")
+text = "Предметы"
+
+[node name="Evaison" type="Button" parent="ActionsPanel/Actions" unique_id=1986339936]
+layout_mode = 2
+size_flags_horizontal = 3
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_auib0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_y8dot")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y8dot")
+text = "Уклонение"
+
+[node name="TextBox" type="Panel" parent="." unique_id=19063476]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 14.0
+offset_top = 9.0
+offset_right = -10.0
+offset_bottom = 98.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_8iya5")
+
+[node name="Label" type="Label" parent="TextBox" unique_id=452899802]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="ActionsPanel/Actions/Attack" to="." method="_on_attack_pressed"]
+[connection signal="pressed" from="ActionsPanel/Actions/Magic" to="." method="_on_magic_pressed"]
+[connection signal="pressed" from="ActionsPanel/Actions/Evaison" to="." method="_on_evaison_pressed"]

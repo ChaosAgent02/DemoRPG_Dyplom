@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://ckdl28fgytfre"]
+
+[ext_resource type="Script" uid="uid://cgdsun2g08tbf" path="res://main_menu.gd" id="1_b07fi"]
+
+[node name="Main_menu" type="Control" unique_id=1775090903]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 6.0
+offset_right = 2.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_b07fi")
+
+[node name="Panel" type="Panel" parent="." unique_id=1298363552]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.282
+anchor_top = 0.30200002
+anchor_right = 0.76400006
+anchor_bottom = 0.749
+offset_left = 0.18598938
+offset_top = -0.08602142
+offset_right = -0.028045654
+offset_bottom = 0.08898926
+
+[node name="Ng_button" type="Button" parent="Panel" unique_id=1031368088]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.22500001
+anchor_top = 0.282
+anchor_right = 0.76000005
+anchor_bottom = 0.47900003
+offset_left = 0.024993896
+offset_top = -0.06600189
+offset_right = 0.039978027
+offset_bottom = -0.027008057
+theme_override_font_sizes/font_size = 20
+text = "ИГРАТЬ"
+
+[node name="Settings_button" type="Button" parent="Panel" unique_id=1573838590]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.22500001
+anchor_top = 0.573
+anchor_right = 0.76000005
+anchor_bottom = 0.77000004
+offset_left = 0.024993896
+offset_top = -0.0490036
+offset_right = 0.039978027
+offset_bottom = -0.010009766
+theme_override_font_sizes/font_size = 20
+text = "НАСТРОЙКИ"
+
+[connection signal="pressed" from="Panel/Ng_button" to="." method="_on_ng_button_pressed"]
+[connection signal="pressed" from="Panel/Settings_button" to="." method="_on_settings_button_pressed"]

@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://bdtvy4ts7siet"]
+
+[ext_resource type="Texture2D" uid="uid://i5tyawasp53t" path="res://Assets/Alvar.png" id="1_7a0p8"]
+[ext_resource type="Script" uid="uid://bmfgoplqv05tg" path="res://NPC/character_body_2d.gd" id="1_guhyp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_guhyp"]
+atlas = ExtResource("1_7a0p8")
+region = Rect2(0, 65, 80, 65)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tglyk"]
+atlas = ExtResource("1_7a0p8")
+region = Rect2(80, 65, 80, 65)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g5k87"]
+atlas = ExtResource("1_7a0p8")
+region = Rect2(160, 65, 80, 65)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a5hk5"]
+atlas = ExtResource("1_7a0p8")
+region = Rect2(0, 0, 80, 65)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yfnvr"]
+atlas = ExtResource("1_7a0p8")
+region = Rect2(80, 0, 80, 65)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fui0s"]
+atlas = ExtResource("1_7a0p8")
+region = Rect2(160, 0, 80, 65)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xelxq"]
+atlas = ExtResource("1_7a0p8")
+region = Rect2(240, 0, 80, 65)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ollv6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_guhyp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tglyk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g5k87")
+}],
+"loop": true,
+"name": &"Fishing",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a5hk5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yfnvr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fui0s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xelxq")
+}],
+"loop": false,
+"name": &"fishing rod",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ukugh"]
+radius = 6.0
+height = 18.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_guhyp"]
+size = Vector2(24, 28)
+
+[node name="Node2D" type="Node2D" unique_id=864684893]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=309792504]
+script = ExtResource("1_guhyp")
+
+[node name="Alvar_anim" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=464485053]
+position = Vector2(-1.9999988, -0.49999934)
+scale = Vector2(0.45000005, 0.47692308)
+sprite_frames = SubResource("SpriteFrames_ollv6")
+animation = &"Fishing"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=666018188]
+position = Vector2(-5, 0)
+shape = SubResource("CapsuleShape2D_ukugh")
+
+[node name="InteractionArea" type="Area2D" parent="CharacterBody2D" unique_id=1097162870]
+position = Vector2(-5, 0)
+collision_layer = 4
+collision_mask = 5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D/InteractionArea" unique_id=358611826]
+position = Vector2(-1, -1)
+shape = SubResource("RectangleShape2D_guhyp")
+
+[node name="InteractionPrompt" type="Label" parent="CharacterBody2D" unique_id=319880550]
+visible = false
+offset_left = -10.0
+offset_top = -39.0
+offset_right = 2.0
+offset_bottom = -16.0
+text = "E"
+
+[connection signal="body_entered" from="CharacterBody2D/InteractionArea" to="CharacterBody2D" method="_on_interaction_area_body_entered"]
+[connection signal="body_exited" from="CharacterBody2D/InteractionArea" to="CharacterBody2D" method="_on_interaction_area_body_exited"]

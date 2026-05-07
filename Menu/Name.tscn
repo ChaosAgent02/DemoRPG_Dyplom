@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://biy6cnlnaqoc8"]
+
+[node name="Control" type="Control" unique_id=1387844919]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=568088481]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.113000005
+anchor_top = 0.093
+anchor_right = 0.84800005
+anchor_bottom = 0.938
+offset_left = -0.17601013
+offset_top = -0.26399994
+offset_right = 0.10394287
+offset_bottom = 0.17596436
+alignment = 1
+
+[node name="NameBox" type="TextEdit" parent="HBoxContainer" unique_id=1810268533]
+custom_minimum_size = Vector2(500, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Tav"

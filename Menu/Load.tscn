@@ -1,0 +1,215 @@
+[gd_scene format=3 uid="uid://cvw8ucumch1q8"]
+
+[ext_resource type="Script" uid="uid://c36xab6f1y3dj" path="res://load.gd" id="1_42ug2"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_utgbh"]
+font_size = 36
+
+[node name="Control" type="Control" unique_id=1020366703]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -3.0
+offset_right = -18.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_42ug2")
+
+[node name="Label" type="Label" parent="." unique_id=1905165213]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.37500003
+anchor_top = 0.003
+anchor_right = 0.62700003
+anchor_bottom = 0.082
+offset_left = -3.0517578e-05
+offset_top = 0.055999994
+offset_right = -0.3040161
+offset_bottom = -1.1360016
+text = "СОХРАНЕНИЯ"
+label_settings = SubResource("LabelSettings_utgbh")
+horizontal_alignment = 1
+
+[node name="Panel" type="Panel" parent="." unique_id=1915874571]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.036000002
+anchor_top = 0.117000006
+anchor_right = 0.98800004
+anchor_bottom = 0.72700006
+offset_left = 0.52799606
+offset_top = 0.18399811
+offset_right = 2.8239746
+offset_bottom = 119.90396
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=810037787]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.021000002
+anchor_top = 0.043
+anchor_right = 0.93700004
+anchor_bottom = 0.929
+offset_left = 0.08899689
+offset_top = 0.01499939
+offset_right = -0.1430664
+offset_bottom = 0.04498291
+theme_override_constants/separation = 10
+
+[node name="Button" type="Button" parent="Panel/VBoxContainer" unique_id=30122916]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "СОХРАНЕНИЕ №1"
+alignment = 0
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/Button" unique_id=1017911102]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.845
+anchor_top = 0.025
+anchor_right = 0.994
+anchor_bottom = 0.312
+offset_left = -1.0700073
+offset_right = -0.96398926
+offset_bottom = 0.03999901
+text = "Дата"
+
+[node name="Label2" type="Label" parent="Panel/VBoxContainer/Button" unique_id=1485062777]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.84300005
+anchor_top = 0.675
+anchor_right = 0.95000005
+anchor_bottom = 0.9620001
+offset_left = 0.94195557
+offset_top = -2.0
+offset_right = 1.131958
+offset_bottom = -1.9600067
+text = "Время"
+
+[node name="Button2" type="Button" parent="Panel/VBoxContainer" unique_id=825623821]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "СОХРАНЕНИЕ №2"
+alignment = 0
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/Button2" unique_id=2009768522]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.845
+anchor_right = 0.994
+anchor_bottom = 0.287
+offset_left = -1.0700073
+offset_top = 2.0
+offset_right = -0.96398926
+offset_bottom = 2.040001
+text = "Дата"
+
+[node name="Label2" type="Label" parent="Panel/VBoxContainer/Button2" unique_id=1253396680]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.84200007
+anchor_top = 0.675
+anchor_right = 0.924
+anchor_bottom = 0.9620001
+offset_left = 1.947937
+offset_top = -2.0
+offset_right = 2.4559937
+offset_bottom = -1.9600067
+text = "Время"
+
+[node name="Button3" type="Button" parent="Panel/VBoxContainer" unique_id=573376151]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "СОХРАНЕНИЕ №3"
+alignment = 0
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/Button3" unique_id=1368462191]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.845
+anchor_right = 0.994
+anchor_bottom = 0.312
+offset_left = -1.0700073
+offset_top = 2.0
+offset_right = -0.96398926
+offset_bottom = 0.03999901
+text = "Дата"
+
+[node name="Label2" type="Label" parent="Panel/VBoxContainer/Button3" unique_id=118558638]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.84300005
+anchor_top = 0.675
+anchor_right = 0.91300005
+anchor_bottom = 0.9620001
+offset_left = 0.94195557
+offset_top = -2.0
+offset_right = 1.3540039
+offset_bottom = -1.9600067
+text = "Время"
+
+[node name="Button4" type="Button" parent="Panel/VBoxContainer" unique_id=944741288]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "СОХРАНЕНИЕ №4"
+alignment = 0
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer/Button4" unique_id=1782420]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.845
+anchor_top = 0.025
+anchor_right = 0.994
+anchor_bottom = 0.312
+offset_left = -1.0700073
+offset_right = -0.96398926
+offset_bottom = 0.03999901
+text = "Дата"
+
+[node name="Label2" type="Label" parent="Panel/VBoxContainer/Button4" unique_id=1055903996]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.84200007
+anchor_top = 0.65000004
+anchor_right = 0.924
+anchor_bottom = 0.93700004
+offset_left = 1.947937
+offset_right = 2.4559937
+offset_bottom = 0.039993286
+text = "Время"
+
+[node name="DelButton" type="Button" parent="Panel" unique_id=903017903]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.772
+anchor_top = 0.74200004
+anchor_right = 0.934
+anchor_bottom = 0.80600005
+offset_left = -0.42803955
+offset_top = -0.1300354
+offset_right = 0.53393555
+offset_bottom = -0.090026855
+text = "УДАЛИТЬ"
+
+[node name="BackButton" type="Button" parent="Panel" unique_id=2099196914]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.38700002
+anchor_top = 0.823
+anchor_right = 0.58900005
+anchor_bottom = 0.93200004
+offset_left = -0.3130188
+offset_top = 0.15499878
+offset_right = -0.31103516
+offset_bottom = 0.019989014
+theme_override_font_sizes/font_size = 25
+text = "НАЗАД"
+
+[connection signal="pressed" from="Panel/BackButton" to="." method="_on_back_button_pressed"]

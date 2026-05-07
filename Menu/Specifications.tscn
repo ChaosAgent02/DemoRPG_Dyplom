@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://w2npfc6p3r43"]
+
+[ext_resource type="Script" uid="uid://bi1pk4ldnice1" path="res://specifications.gd" id="1_a3kmj"]
+
+[node name="Control" type="Control" unique_id=1760024536]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_a3kmj")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1251900202]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.113000005
+anchor_top = 0.093
+anchor_right = 0.84800005
+anchor_bottom = 0.938
+offset_left = -0.17601013
+offset_top = -0.26399994
+offset_right = 0.10394287
+offset_bottom = 0.17596436
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Power" type="HBoxContainer" parent="VBoxContainer" unique_id=1390061257]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="PowerName" type="Label" parent="VBoxContainer/Power" unique_id=804388415]
+layout_mode = 2
+text = "СИЛА"
+
+[node name="PowMin" type="Button" parent="VBoxContainer/Power" unique_id=690843060]
+layout_mode = 2
+text = "-"
+
+[node name="PowNum" type="Label" parent="VBoxContainer/Power" unique_id=2104865546]
+layout_mode = 2
+text = "10"
+
+[node name="PowPlus" type="Button" parent="VBoxContainer/Power" unique_id=480937535]
+layout_mode = 2
+text = "+"
+
+[node name="Dexterity" type="HBoxContainer" parent="VBoxContainer" unique_id=1932060066]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="DexName" type="Label" parent="VBoxContainer/Dexterity" unique_id=765005434]
+layout_mode = 2
+text = "ЛОВКОСТЬ"
+
+[node name="DexMin" type="Button" parent="VBoxContainer/Dexterity" unique_id=1520200688]
+layout_mode = 2
+text = "-"
+
+[node name="DexNum" type="Label" parent="VBoxContainer/Dexterity" unique_id=755854379]
+layout_mode = 2
+text = "10"
+
+[node name="DexPlus" type="Button" parent="VBoxContainer/Dexterity" unique_id=227888179]
+layout_mode = 2
+text = "+"
+
+[node name="Constitution" type="HBoxContainer" parent="VBoxContainer" unique_id=1130950571]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="ConName" type="Label" parent="VBoxContainer/Constitution" unique_id=1271049204]
+layout_mode = 2
+text = "ТЕЛОСЛОЖЕНИЕ"
+
+[node name="ConMin" type="Button" parent="VBoxContainer/Constitution" unique_id=1080981128]
+layout_mode = 2
+text = "-"
+
+[node name="ConNum" type="Label" parent="VBoxContainer/Constitution" unique_id=299555690]
+layout_mode = 2
+text = "10"
+
+[node name="ConPlus" type="Button" parent="VBoxContainer/Constitution" unique_id=1269716539]
+layout_mode = 2
+text = "+"
+
+[node name="Intelligence" type="HBoxContainer" parent="VBoxContainer" unique_id=1801028036]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="IntName" type="Label" parent="VBoxContainer/Intelligence" unique_id=608194228]
+layout_mode = 2
+text = "ИНТЕЛЛЕКТ"
+
+[node name="IntMin" type="Button" parent="VBoxContainer/Intelligence" unique_id=2034760174]
+layout_mode = 2
+text = "-"
+
+[node name="IntNum" type="Label" parent="VBoxContainer/Intelligence" unique_id=1845879501]
+layout_mode = 2
+text = "10"
+
+[node name="IntPlus" type="Button" parent="VBoxContainer/Intelligence" unique_id=1189846258]
+layout_mode = 2
+text = "+"
+
+[node name="Confirm" type="Button" parent="VBoxContainer" unique_id=1181064244]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Подтвердить"
+
+[connection signal="pressed" from="VBoxContainer/Power/PowMin" to="." method="_on_pow_min_pressed"]
+[connection signal="pressed" from="VBoxContainer/Power/PowPlus" to="." method="_on_pow_plus_pressed"]
+[connection signal="pressed" from="VBoxContainer/Dexterity/DexMin" to="." method="_on_dex_min_pressed"]
+[connection signal="pressed" from="VBoxContainer/Dexterity/DexPlus" to="." method="_on_dex_plus_pressed"]
+[connection signal="pressed" from="VBoxContainer/Constitution/ConMin" to="." method="_on_con_min_pressed"]
+[connection signal="pressed" from="VBoxContainer/Constitution/ConPlus" to="." method="_on_con_plus_pressed"]
+[connection signal="pressed" from="VBoxContainer/Intelligence/IntMin" to="." method="_on_int_min_pressed"]
+[connection signal="pressed" from="VBoxContainer/Intelligence/IntPlus" to="." method="_on_int_plus_pressed"]
+[connection signal="pressed" from="VBoxContainer/Confirm" to="." method="_on_confirm_pressed"]

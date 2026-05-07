@@ -1,0 +1,35 @@
+# Godot-specific ignores
+.godot/
+imported/
+.import/
+.thumbnails/
+export_presets.cfg
+
+# Editor settings (опционально - если хотите делиться настройками, закомментируйте)
+# .editorconfig
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files (если используете)
+.vscode/
+.idea/
+*.code-workspace
+
+# Export files
+/build/
+/export/
+*.exe
+*.pck
+*.zip
+
+# User data
+user_data/
+

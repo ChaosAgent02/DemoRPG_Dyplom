@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="PlayerClass" format=3 uid="uid://bpflb2ow5t5kr"]
+
+[ext_resource type="Script" uid="uid://b5qf1g76g0r60" path="res://Classes.gd" id="1_1sgev"]
+
+[resource]
+script = ExtResource("1_1sgev")
+name = "Волшебник"
+agility_bonus = 1
+intelligence_bonus = 4
+metadata/_custom_type_script = "uid://b5qf1g76g0r60"

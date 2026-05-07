@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://5x5ydovtbub7"]
+
+[ext_resource type="Script" uid="uid://qvidubgfscgc" path="res://Menu/classes.gd" id="1_vf258"]
+[ext_resource type="Resource" uid="uid://bpflb2ow5t5kr" path="res://Resources/wizard.tres" id="2_4g65n"]
+[ext_resource type="Resource" uid="uid://dymsnbsph44ka" path="res://Resources/warrior.tres" id="3_d61hg"]
+[ext_resource type="Resource" uid="uid://csu4yu3k22sum" path="res://Resources/paladin.tres" id="4_sbbmy"]
+
+[node name="Control" type="Control" unique_id=2126286854]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vf258")
+wizard = ExtResource("2_4g65n")
+warrior = ExtResource("3_d61hg")
+paladin = ExtResource("4_sbbmy")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1894207114]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.11400001
+anchor_top = 0.093
+anchor_right = 0.84900004
+anchor_bottom = 0.938
+offset_left = -1.3280029
+offset_top = -0.26399994
+offset_right = -1.0480347
+offset_bottom = 0.17596436
+theme_override_constants/separation = 50
+alignment = 1
+
+[node name="PalBut" type="Button" parent="HBoxContainer" unique_id=4880241]
+custom_minimum_size = Vector2(110, 110)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Паладин"
+
+[node name="WizBut" type="Button" parent="HBoxContainer" unique_id=1771880594]
+custom_minimum_size = Vector2(110, 110)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Волшебник"
+
+[node name="WarBut" type="Button" parent="HBoxContainer" unique_id=942097334]
+custom_minimum_size = Vector2(110, 110)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Воин"
+
+[connection signal="pressed" from="HBoxContainer/PalBut" to="." method="_on_pal_but_pressed"]
+[connection signal="pressed" from="HBoxContainer/WizBut" to="." method="_on_wiz_but_pressed"]
+[connection signal="pressed" from="HBoxContainer/WarBut" to="." method="_on_war_but_pressed"]

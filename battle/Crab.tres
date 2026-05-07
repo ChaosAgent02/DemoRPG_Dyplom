@@ -1,0 +1,7 @@
+[gd_resource type="Resource" format=3 uid="uid://5n25ilhnjp0h"]
+
+[ext_resource type="Script" uid="uid://cswev2wf3rmsm" path="res://battle/BaseEnemy.gd" id="1_baixx"]
+
+[resource]
+script = ExtResource("1_baixx")
+name = "Гигантский краб"
