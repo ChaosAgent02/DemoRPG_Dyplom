@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b5k3hlr7hqnjt"]
 
-[ext_resource type="Script" uid="uid://2o4eubylq472" path="res://panel_container.gd" id="1_srtw7"]
+[ext_resource type="Script" uid="uid://2o4eubylq472" path="res://NPC/panel_container.gd" id="1_srtw7"]
 
 [node name="PanelContainer" type="PanelContainer" unique_id=1595244301]
 custom_minimum_size = Vector2(0, 170)

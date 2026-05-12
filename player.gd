@@ -8,19 +8,16 @@ var last_direction := "Down"
 var current_hp: int
 var current_mana: int
 func _ready ():
+	add_to_group("Player")
+	GameState.can_pause = true
 	if GameState.stats == null:
 		push_error("Нет данных персонажа!")
 		return
 	stats = GameState.stats.duplicate()
 	race = GameState.race
 	player_class = GameState.player_class
-	if race:
-		race.apply(stats)
-		
-		if race.sprite_frames:
-			animated_sprite.sprite_frames = race.sprite_frames
-	if player_class:
-		player_class.apply(stats)
+	if race and race.sprite_frames:
+		animated_sprite.sprite_frames = race.sprite_frames
 	current_hp = stats.get_max_hp()
 	current_mana = stats.get_max_mana()
 	print("FINAL STATS:")
@@ -30,10 +27,10 @@ func _ready ():
 	print("INT:", stats.intelligence)
 	print ("HP: ", current_hp)
 	print ("MANA: ", current_mana)
+	global_position = Vector2(GameState.player_x, GameState.player_y)
 func _physics_process(delta: float) -> void:
 	var input_direction := Input.get_vector("Left", "Right", "Up", "Down")
 	velocity = input_direction * SPEED
-	
 	update_animation(input_direction)
 	move_and_slide()
 

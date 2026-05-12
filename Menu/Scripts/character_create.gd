@@ -66,4 +66,29 @@ func _on_start_pressed() -> void:
 	if GameState.race == null or GameState.player_class == null or GameState.stats == null:
 		print("Не всё выбрано!")
 		return
+	GameState.race.apply(GameState.stats)
+	GameState.player_class.apply(GameState.stats)
+	create_initial_save()
 	get_tree().change_scene_to_file("res://Locations/Beach.tscn")
+func create_initial_save():
+	var path = "user://save_" + str(GameState.current_save_slot) + ".json"
+	
+	var save_data = {
+		"date": Time.get_date_string_from_system(),
+		"time": Time.get_time_string_from_system().left(5),
+		"player_name": GameState.player_name,
+		"race_path": GameState.race.resource_path,
+		"class_path": GameState.player_class.resource_path,
+		"stats": {
+			"strength": GameState.stats.strength,
+			"agility": GameState.stats.agility,
+			"constitution": GameState.stats.constitution,
+			"intelligence": GameState.stats.intelligence
+		},
+		"current_scene": "res://Locations/Beach.tscn",
+		"player_x": 30.0,
+		"player_y": 172.0
+	}
+	
+	var file = FileAccess.open(path, FileAccess.WRITE)
+	file.store_string(JSON.stringify(save_data))

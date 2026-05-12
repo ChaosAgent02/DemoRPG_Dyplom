@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c7qmdwh6pkkaj"]
 
-[ext_resource type="Script" uid="uid://cfv6jrivhyxj7" path="res://battle.gd" id="1_5i14j"]
+[ext_resource type="Script" uid="uid://cfv6jrivhyxj7" path="res://battle/battle.gd" id="1_5i14j"]
 [ext_resource type="Resource" uid="uid://5n25ilhnjp0h" path="res://battle/Crab.tres" id="2_4mnim"]
 [ext_resource type="Texture2D" uid="uid://crn6o87ard86j" path="res://Assets/ElfWalkSpritesheet.png" id="2_5i14j"]
 [ext_resource type="Texture2D" uid="uid://psa8blqbrbvg" path="res://Assets/Crab_Sprite_Sheet.png" id="3_6hnvb"]

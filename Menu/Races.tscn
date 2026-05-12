@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c5abmixy64bbg"]
 
-[ext_resource type="Script" uid="uid://pwtehd58kga" path="res://Menu/races.gd" id="1_i4owu"]
+[ext_resource type="Script" uid="uid://pwtehd58kga" path="res://Menu/Scripts/races.gd" id="1_i4owu"]
 [ext_resource type="Resource" uid="uid://ew1arja2qjsi" path="res://Resources/orc.tres" id="2_qmik8"]
 [ext_resource type="Resource" uid="uid://0v75v6n2pg0i" path="res://Resources/human.tres" id="3_ds5qn"]
 [ext_resource type="Resource" uid="uid://d1wve1q6h3c41" path="res://Resources/elf.tres" id="4_nn5ah"]

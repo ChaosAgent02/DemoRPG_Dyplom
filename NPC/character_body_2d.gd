@@ -6,7 +6,6 @@ extends CharacterBody2D
 const FISHING_DURATION = 15.0
 var fishing_timer = 0.0
 var player_in_range = false
-var has_talked = false
 var current_player = null
 var frozen_player = null
 var is_fishing = true
@@ -76,7 +75,7 @@ func start_dialogue():
 	var ui = get_tree().get_nodes_in_group("ui")[0]
 	ui.add_child(dialogue_panel)
 	var starting_id = "0"
-	if has_talked  == true:
+	if GameState.events.get("alvar_has_talked", false) == true:
 		starting_id = "7"
 	dialogue_panel.start_dialogue(starting_id, dialogue_data)
 	dialogue_panel.dialogue_finished.connect(_on_dialogue_finished)
@@ -88,7 +87,7 @@ func _on_dialogue_finished():
 		print("Диалог завершён! АНФРИИИИЗ")
 		frozen_player.process_mode = Node.PROCESS_MODE_INHERIT
 		frozen_player = null
-	has_talked = true
+		GameState.events["alvar_has_talked"] = true
 func _on_interaction_area_body_entered(body: Node2D) -> void:
 	if body.name == "Player":
 		player_in_range = true

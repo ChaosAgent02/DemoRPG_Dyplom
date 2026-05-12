@@ -71,7 +71,8 @@
 			"options": [
 				{
 					"text": "Спасибо, до встречи!",
-					"next_id": "-1"
+					"next_id": "-1",
+					"action": "quest_alvar_bucket"
 				}
 			]
 		},

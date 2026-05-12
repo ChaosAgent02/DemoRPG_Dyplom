@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cgcptha2oeubi"]
 
-[ext_resource type="Script" uid="uid://m760belc8wln" path="res://character_create.gd" id="1_5akvr"]
+[ext_resource type="Script" uid="uid://m760belc8wln" path="res://Menu/Scripts/character_create.gd" id="1_5akvr"]
 [ext_resource type="PackedScene" uid="uid://5x5ydovtbub7" path="res://Menu/Classes.tscn" id="2_kia6g"]
 [ext_resource type="PackedScene" uid="uid://c5abmixy64bbg" path="res://Menu/Races.tscn" id="3_5ih8d"]
 [ext_resource type="PackedScene" uid="uid://w2npfc6p3r43" path="res://Menu/Specifications.tscn" id="4_2qxjh"]

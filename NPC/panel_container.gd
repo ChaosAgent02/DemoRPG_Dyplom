@@ -60,10 +60,16 @@ func show_current_dialogue():
 		button.text = option["text"]
 		button.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
 		button.set_meta("next_dialog", str(option["next_id"]))
+		if option.has("action"):
+			button.set_meta("action", option["action"])
 		button.pressed.connect(_on_option_selected.bind(button))
 		options_container.add_child(button)
 
 func _on_option_selected(button: Button):
+	if button.has_meta("action"):
+		var action_name = button.get_meta("action")
+		GameState.set_event(action_name, "active") 
+		print("Новый квест получен: ", action_name)
 	var next_id = button.get_meta("next_dialog")
 	if next_id == "-1":
 		finish_dialogue()

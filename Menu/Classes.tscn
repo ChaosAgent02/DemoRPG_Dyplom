@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://5x5ydovtbub7"]
 
-[ext_resource type="Script" uid="uid://qvidubgfscgc" path="res://Menu/classes.gd" id="1_vf258"]
+[ext_resource type="Script" uid="uid://qvidubgfscgc" path="res://Menu/Scripts/classes.gd" id="1_vf258"]
 [ext_resource type="Resource" uid="uid://bpflb2ow5t5kr" path="res://Resources/wizard.tres" id="2_4g65n"]
 [ext_resource type="Resource" uid="uid://dymsnbsph44ka" path="res://Resources/warrior.tres" id="3_d61hg"]
 [ext_resource type="Resource" uid="uid://csu4yu3k22sum" path="res://Resources/paladin.tres" id="4_sbbmy"]

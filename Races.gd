@@ -7,7 +7,6 @@ class_name Race
 @export var agility_bonus: int = 0
 @export var constitution_bonus: int = 0
 @export var intelligence_bonus: int = 0
-
 @export var sprite_frames: SpriteFrames
 
 func apply(stats):

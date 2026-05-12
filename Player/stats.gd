@@ -8,4 +8,4 @@ class_name Stats
 func get_max_hp() -> int:
 	return 10 + constitution * 10
 func get_max_mana() -> int: 
-	return 5 + intelligence * 10
+	return intelligence * 5
